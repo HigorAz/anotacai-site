@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anotaçaí: privacy policy</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <p><a href="index.html">Anotaçaí</a></p>
+      <h1>Privacy policy</h1>
+      <p class="lead">Last changed on 29 November 2026.</p>
+
+      <p>
+        Anotaçaí is a desktop app that runs on your computer. The project has no server, no account system
+        and no telemetry. The people who make Anotaçaí never receive your calendar, your recordings or
+        anything else from your computer.
+      </p>
+
+      <h2>What Anotaçaí reads from your calendar</h2>
+      <p>
+        When you connect Google Calendar or a Microsoft account, Anotaçaí asks for read-only access to your
+        calendar events. For Google this is the permission
+        <code>calendar.events.readonly</code>, plus <code>openid</code>, which is used only to tell one
+        signed-in account from another. For Microsoft it is <code>Calendars.Read</code>.
+      </p>
+      <p>From each event it reads:</p>
+      <ul>
+        <li>the title, the start and end time, and whether it was cancelled;</li>
+        <li>the organizer, the attendees and their responses, including yours;</li>
+        <li>the location, the description and the link to join the call.</li>
+      </ul>
+      <p>It cannot create, change or delete events, and it reads nothing else from your account.</p>
+
+      <h2>How it is used</h2>
+      <ul>
+        <li>To show your next meetings and a button to join them.</li>
+        <li>To remind you before a meeting and offer to record it.</li>
+        <li>To apply rules you wrote, such as never recording meetings with a certain person.</li>
+        <li>To put the meeting's title and attendee names in the notes file of a meeting you recorded.</li>
+      </ul>
+
+      <h2>Where it is kept</h2>
+      <p>
+        Calendar events are kept on your computer only. The sign-in token that Google or Microsoft gives the
+        app is stored on your computer, encrypted with the system keychain (Keychain on macOS, the Windows
+        data protection service on Windows). Nothing is copied to a server of the project, because there is
+        none.
+      </p>
+
+      <h2>What leaves your computer</h2>
+      <ul>
+        <li>
+          <strong>To Google or Microsoft:</strong> the requests that read your calendar, sent directly from
+          your computer.
+        </li>
+        <li>
+          <strong>To Claude (Anthropic), only if you turn it on:</strong> Anotaçaí can prepare a short brief
+          before a meeting. That is off unless you add your own Claude key and write a rule that allows it.
+          Then the meeting's title, time and attendee names are sent to Claude, together with summaries of
+          your own past meetings. The description of the event is never sent. Without that rule, no calendar
+          data is sent to any AI service.
+        </li>
+        <li><strong>To nobody else.</strong> Nothing is sold, shared or used for advertising.</li>
+      </ul>
+      <p>
+        Anotaçaí's use of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy"
+          >Google API Services User Data Policy</a
+        >, including the Limited Use requirements. Calendar data is not used to develop, improve or train
+        generalized AI or machine learning models.
+      </p>
+
+      <h2>How to remove access and delete the data</h2>
+      <ul>
+        <li>In Anotaçaí: Settings, Calendars, Disconnect. This deletes the saved sign-in from your computer.</li>
+        <li>
+          At Google: your Google Account, Security, Your connections to third-party apps and services,
+          Anotaçaí, Delete all connections.
+        </li>
+        <li>At Microsoft: your account's privacy page, Apps and services that can access your data.</li>
+        <li>
+          Uninstalling Anotaçaí and deleting its data folder removes everything it kept. Notes files you
+          asked it to write stay in the folder you chose until you delete them.
+        </li>
+      </ul>
+
+      <h2>Recordings</h2>
+      <p>
+        Audio is recorded only when you start a recording or a rule of yours does. Audio and transcripts
+        stay on your computer; audio is never sent anywhere.
+      </p>
+
+      <h2>Children</h2>
+      <p>Anotaçaí is not meant for children under 13.</p>
+
+      <h2>Changes and contact</h2>
+      <p>
+        Changes to this policy are published on this page with a new date. Questions go to the
+        <a href="https://github.com/HigorAz/anotacai-site/issues">issues page</a>.
+      </p>
+    </main>
+  </body>
+</html>
