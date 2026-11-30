@@ -23,7 +23,14 @@
         When you connect Google Calendar or a Microsoft account, Anotaçaí asks for read-only access to your
         calendar events. For Google this is the permission
         <code>calendar.events.readonly</code>, plus <code>openid</code>, which is used only to tell one
-        signed-in account from another. For Microsoft it is <code>Calendars.Read</code>.
+        signed-in account from another, and <code>email</code>, which gives the address of the account you
+        signed in with. For Microsoft it is <code>Calendars.Read</code>; Microsoft gives the address of the
+        account with the sign-in.
+      </p>
+      <p>
+        You can connect more than one Google account and more than one Microsoft account. The address is used
+        for one thing: to show you, in Anotaçaí's settings and menu, which account is which, and to tell
+        Google or Microsoft which account a later sign-in is for.
       </p>
       <p>From each event it reads:</p>
       <ul>
@@ -31,7 +38,10 @@
         <li>the organizer, the attendees and their responses, including yours;</li>
         <li>the location, the description and the link to join the call.</li>
       </ul>
-      <p>It cannot create, change or delete events, and it reads nothing else from your account.</p>
+      <p>
+        It cannot create, change or delete events, and apart from the address of the account it reads nothing
+        else from your account.
+      </p>
 
       <h2>How it is used</h2>
       <ul>
@@ -45,8 +55,9 @@
       <p>
         Calendar events are kept on your computer only. The sign-in token that Google or Microsoft gives the
         app is stored on your computer, encrypted with the system keychain (Keychain on macOS, the Windows
-        data protection service on Windows). Nothing is copied to a server of the project, because there is
-        none.
+        data protection service on Windows). The addresses of the accounts you signed in to are kept in
+        Anotaçaí's settings file on your computer. Nothing is copied to a server of the project, because there
+        is none.
       </p>
 
       <h2>What leaves your computer</h2>
