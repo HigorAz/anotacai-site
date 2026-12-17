@@ -4,10 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Anotaçaí</title>
+    <meta
+      name="description"
+      content="Meeting notes from your menu bar, recorded and transcribed on your own computer. Free and open source."
+    />
+    <link rel="icon" href="icon.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main>
+      <p class="lang"><a href="pt/" lang="pt-BR" hreflang="pt-BR">Português</a></p>
       <img src="icon.png" alt="" width="96" height="96" />
       <h1>Anotaçaí</h1>
       <p class="lead">
@@ -15,12 +21,67 @@
         you choose and transcribes them on your own computer.
       </p>
 
+      <div class="downloads">
+        <p>
+          <a class="button" href="https://github.com/HigorAz/anotacai/releases/latest/download/Anotacai-mac-arm64.dmg"
+            >Download for Mac</a
+          >
+          <span class="note">Apple silicon, macOS 14.2 or newer</span>
+        </p>
+        <p>
+          <a
+            class="button quiet"
+            href="https://github.com/HigorAz/anotacai/releases/latest/download/Anotacai-Setup-win-x64.exe"
+            >Download for Windows</a
+          >
+          <span class="note">Windows 11, 64 bit. Experimental</span>
+        </p>
+      </div>
+      <p class="note">
+        Free, with no account. What changed in each version is on the
+        <a href="https://github.com/HigorAz/anotacai/releases">releases page</a>.
+      </p>
+
+      <h2 id="install">Install in three steps</h2>
+      <h3>On a Mac</h3>
+      <ol>
+        <li>Open the file you downloaded and drag Anotaçaí onto the Applications folder beside it.</li>
+        <li>
+          Open Anotaçaí from Applications. The first time, macOS stops it and says it could not check the
+          app. Open System Settings, Privacy &amp; Security, scroll down to the line about Anotaçaí and
+          press <strong>Open Anyway</strong>. This is asked once.
+        </li>
+        <li>
+          Follow the setup window: where your notes go, your calendar, the microphone, and the speech model
+          (a download of about 490 MB). The icon then lives in the menu bar.
+        </li>
+      </ol>
+      <h3>On Windows</h3>
+      <ol>
+        <li>Run the file you downloaded. It installs for your user only and asks for no administrator.</li>
+        <li>
+          Windows shows "Windows protected your PC" the first time. Press <strong>More info</strong>, then
+          <strong>Run anyway</strong>.
+        </li>
+        <li>Follow the setup window, as on a Mac. The icon then lives in the tray.</li>
+      </ol>
+      <p>
+        Why the warnings: the app carries no certificate bought from Apple or Microsoft. It is built in the
+        open, by GitHub, from the public source, and the
+        <a href="https://github.com/HigorAz/anotacai/blob/main/docs/install.md">install guide</a> says how to
+        check that a download is that build. The guide also covers updating and removing the app, and
+        <a href="https://github.com/HigorAz/anotacai/blob/main/docs/getting-started.md">getting started</a>
+        walks you through your first recording.
+      </p>
+
       <h2>What it does</h2>
       <ul>
         <li>Shows your next meeting and a button to join it.</li>
-        <li>Records a meeting only when you ask, or when a rule you wrote says so.</li>
-        <li>Transcribes on your computer. Audio never leaves it.</li>
+        <li>Records a meeting only when you ask, or when a rule you wrote says so. No bot joins the call.</li>
+        <li>Transcribes on your computer, in Portuguese and English. Audio never leaves it.</li>
         <li>Writes each meeting as a plain text file in a folder you choose.</li>
+        <li>Types what you dictate into any app, with a hotkey.</li>
+        <li>Summaries by Claude, only if you turn them on.</li>
       </ul>
 
       <h2>Your calendar</h2>
@@ -38,8 +99,9 @@
       <h2>Open source</h2>
       <p>
         Anotaçaí is free and open source, under the MIT licence. It runs on macOS; Windows is still
-        experimental. The <a href="https://github.com/HigorAz/anotacai">source code</a> is on GitHub, and for
-        now you build the app yourself: its README says how. Questions and problems go to the
+        experimental. The <a href="https://github.com/HigorAz/anotacai">source code</a> is on GitHub, with
+        the <a href="https://github.com/HigorAz/anotacai/blob/main/docs/guide.md">full manual</a> and the
+        way to build the app yourself. Questions and problems go to the
         <a href="https://github.com/HigorAz/anotacai/issues">issues page</a>.
       </p>
     </main>
