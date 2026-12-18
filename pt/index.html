@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anotaçaí</title>
+    <meta
+      name="description"
+      content="Anotações de reunião na barra de menus, gravadas e transcritas no seu próprio computador. Grátis e de código aberto."
+    />
+    <link rel="icon" href="../icon.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main>
+      <p class="lang"><a href="../" lang="en" hreflang="en">English</a></p>
+      <img src="../icon.png" alt="" width="96" height="96" />
+      <h1>Anotaçaí</h1>
+      <p class="lead">
+        Um companheiro de reuniões na barra de menus ou na bandeja do sistema. Mostra a sua próxima reunião,
+        grava as reuniões que você escolher e transcreve tudo no seu próprio computador.
+      </p>
+
+      <div class="downloads">
+        <p>
+          <a class="button" href="https://github.com/HigorAz/anotacai/releases/latest/download/Anotacai-mac-arm64.dmg"
+            >Baixar para Mac</a
+          >
+          <span class="note">Apple silicon, macOS 14.2 ou mais novo</span>
+        </p>
+        <p>
+          <a
+            class="button quiet"
+            href="https://github.com/HigorAz/anotacai/releases/latest/download/Anotacai-Setup-win-x64.exe"
+            >Baixar para Windows</a
+          >
+          <span class="note">Windows 11, 64 bits. Experimental</span>
+        </p>
+      </div>
+      <p class="note">
+        Grátis e sem conta. O que mudou em cada versão está na
+        <a href="https://github.com/HigorAz/anotacai/releases">página de versões</a>.
+      </p>
+
+      <h2 id="instalar">Instale em três passos</h2>
+      <h3>No Mac</h3>
+      <ol>
+        <li>Abra o arquivo baixado e arraste o Anotaçaí para a pasta Aplicativos ao lado dele.</li>
+        <li>
+          Abra o Anotaçaí pela pasta Aplicativos. Na primeira vez, o macOS bloqueia e diz que não conseguiu
+          verificar o app. Abra Ajustes do Sistema, Privacidade e Segurança, role até a linha sobre o
+          Anotaçaí e clique em <strong>Abrir Mesmo Assim</strong>. Isso é pedido uma vez só.
+        </li>
+        <li>
+          Siga a janela de configuração: onde ficam as suas anotações, o calendário, o microfone e o modelo
+          de fala (um download de uns 490 MB). Depois disso o ícone fica na barra de menus.
+        </li>
+      </ol>
+      <h3>No Windows</h3>
+      <ol>
+        <li>Execute o arquivo baixado. Ele instala só para o seu usuário e não pede administrador.</li>
+        <li>
+          Na primeira vez, o Windows mostra "O Windows protegeu o computador". Clique em
+          <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.
+        </li>
+        <li>Siga a janela de configuração, como no Mac. Depois disso o ícone fica na bandeja.</li>
+      </ol>
+      <p>
+        Por que os avisos: o app não tem um certificado comprado da Apple ou da Microsoft. Ele é montado às
+        claras, pelo GitHub, a partir do código público, e o
+        <a href="https://github.com/HigorAz/anotacai/blob/main/docs/pt-BR/instalar.md">guia de instalação</a>
+        mostra como conferir que o arquivo baixado é esse. O guia também explica como atualizar e remover o
+        app, e os
+        <a href="https://github.com/HigorAz/anotacai/blob/main/docs/pt-BR/primeiros-passos.md"
+          >primeiros passos</a
+        >
+        levam você até a primeira gravação.
+      </p>
+
+      <h2>O que ele faz</h2>
+      <ul>
+        <li>Mostra a sua próxima reunião e um botão para entrar nela.</li>
+        <li>
+          Grava uma reunião só quando você pede, ou quando uma regra sua manda. Nenhum robô entra na chamada.
+        </li>
+        <li>Transcreve no seu computador, em português e inglês. O áudio nunca sai dele.</li>
+        <li>Escreve cada reunião como um arquivo de texto simples, em uma pasta que você escolhe.</li>
+        <li>Digita o que você dita em qualquer app, com um atalho.</li>
+        <li>Resumos pelo Claude, só se você ligar.</li>
+      </ul>
+
+      <h2>O seu calendário</h2>
+      <p>
+        O Anotaçaí pode ler o seu Google Agenda ou o seu calendário da Microsoft para saber quando são as
+        suas reuniões e quem participa. O acesso é só de leitura: ele não cria, não altera e não apaga nada.
+        Você entra pelo seu próprio navegador, e o login acontece entre o seu computador e o Google ou a
+        Microsoft. O Anotaçaí não tem servidor nem sistema de contas.
+      </p>
+      <p>
+        Leia a <a href="../privacy.html">política de privacidade</a> (em inglês) para saber exatamente o que
+        é lido, onde fica guardado e como remover o acesso.
+      </p>
+
+      <h2>Código aberto</h2>
+      <p>
+        O Anotaçaí é grátis e de código aberto, sob a licença MIT. Ele roda no macOS; o Windows ainda é
+        experimental. O <a href="https://github.com/HigorAz/anotacai">código-fonte</a> está no GitHub, com o
+        <a href="https://github.com/HigorAz/anotacai/blob/main/docs/guide.md">manual completo</a> (em inglês)
+        e o jeito de montar o app você mesmo. Dúvidas e problemas vão para a
+        <a href="https://github.com/HigorAz/anotacai/issues">página de issues</a>.
+      </p>
+    </main>
+  </body>
+</html>
